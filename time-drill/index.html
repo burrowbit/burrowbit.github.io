@@ -93,10 +93,12 @@ body {
 		<link id="-gd-engine-icon" rel="icon" type="image/png" href="index.icon.png" />
 <link rel="apple-touch-icon" href="index.apple-touch-icon.png"/>
 <script src="https://game-cdn.poki.com/scripts/v2/poki-sdk.js"></script>
+<style>html, body, canvas { user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; -webkit-tap-highlight-color: transparent; }</style>
 <script>
 // Poki: start SDK (gra ładuje się także, gdy SDK nie wstanie) i bez przewijania strony klawiszami.
 if (typeof PokiSDK !== 'undefined') { PokiSDK.init().catch(function () {}); }
 window.addEventListener('keydown', function (ev) { if (['ArrowDown', 'ArrowUp', ' '].includes(ev.key)) { ev.preventDefault(); } });
+window.addEventListener('contextmenu', function (ev) { ev.preventDefault(); });
 window.addEventListener('wheel', function (ev) { ev.preventDefault(); }, { passive: false });
 </script>
 <!-- Automatically added by Sentry SDK -->
